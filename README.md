@@ -72,9 +72,9 @@ O limiar e o modelo foram fixados antes da avaliação do teste. As restantes li
 servem para comparação descritiva; não foram usadas para voltar a escolher o modelo.
 AP significa average precision, não a área trapezoidal da curva precisão–recall.
 
-![Curvas de avaliação](resultados/curvas_teste.png)
+![Curvas de avaliação](curvas_teste.png)
 
-![Matriz de confusão](resultados/matriz_confusao.png)
+![Matriz de confusão](matriz_confusao.png)
 
 ## Explicação SHAP
 Explicamos o modelo selecionado, com uma amostra aleatória de até 100 linhas de teste,
@@ -88,9 +88,9 @@ As contribuições explicam a saída do modelo, não relações de causa e efeit
 Não podemos atribuir significado financeiro original a `V1`–`V28`.
 A escala da explicação nesta execução é **log-odds da fraude**.
 
-![Importância SHAP](resultados/shap_global.png)
+![Importância SHAP](shap_global.png)
 
-![Explicação de um alerta](resultados/shap_local.png)
+![Explicação de um alerta](shap_local.png)
 
 ## O que acrescentei ao percurso descrito no desafio
 - Conjunto de validação separado, mantendo o teste reservado.
