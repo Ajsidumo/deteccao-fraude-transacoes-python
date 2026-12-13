@@ -1,0 +1,10 @@
+# Os dados são lidos pelo endereço indicado no notebook.
+creditcard.csv
+data/
+dados/
+*.parquet
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
